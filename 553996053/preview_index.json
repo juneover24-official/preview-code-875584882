@@ -1,7 +1,7 @@
 {
   "qq_number": "875584882",
   "group_number": "553996053",
-  "updated_at": "2026-12-12T15:09:50+00:00",
+  "updated_at": "2026-12-12T15:10:29+00:00",
   "skins": [
     {
       "name": "兔叽年24",
@@ -1721,6 +1721,13 @@
       "thumb": "兔叽年201.bds_py_26_light_thumb.png",
       "full": "兔叽年201.bds_py_26_light_thumb.png",
       "file_id": "d4bc8c4ddd5c02b29378462b2800171c"
+    },
+    {
+      "name": "兔叽年195",
+      "file": "兔叽年195.bds",
+      "thumb": "兔叽年195.bds_py_26_light_thumb.png",
+      "full": "兔叽年195.bds_py_26_light_thumb.png",
+      "file_id": "2ce482e02be06364e7c0a90bc323e694"
     }
   ]
 }
