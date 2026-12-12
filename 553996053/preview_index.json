@@ -1,7 +1,7 @@
 {
   "qq_number": "875584882",
   "group_number": "553996053",
-  "updated_at": "2026-12-12T15:09:41+00:00",
+  "updated_at": "2026-12-12T15:09:50+00:00",
   "skins": [
     {
       "name": "兔叽年24",
@@ -1709,18 +1709,18 @@
       "file_id": "19acc04db6857c7e4f6fda0a79439b6a"
     },
     {
-      "name": "兔叽年201",
-      "file": "兔叽年201.bds",
-      "thumb": "兔叽年201.bds_py_26_light_thumb.png",
-      "full": "兔叽年201.bds_py_26_light_thumb.png",
-      "file_id": "d4bc8c4ddd5c02b29378462b2800171c"
-    },
-    {
       "name": "兔叽年202",
       "file": "兔叽年203.bds",
       "thumb": "兔叽年203.bds_py_26_light_thumb.png",
       "full": "兔叽年203.bds_py_26_light_thumb.png",
       "file_id": "0913b1401e25eee1978063c5984292d1"
+    },
+    {
+      "name": "兔叽年201",
+      "file": "兔叽年201.bds",
+      "thumb": "兔叽年201.bds_py_26_light_thumb.png",
+      "full": "兔叽年201.bds_py_26_light_thumb.png",
+      "file_id": "d4bc8c4ddd5c02b29378462b2800171c"
     }
   ]
 }
