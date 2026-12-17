@@ -1,7 +1,7 @@
 {
   "qq_number": "875584882",
   "group_number": "672349626",
-  "updated_at": "2026-12-17T09:42:13+00:00",
+  "updated_at": "2026-12-17T09:43:34+00:00",
   "skins": [
     {
       "name": "兔叽の永会485",
@@ -2809,6 +2809,13 @@
       "thumb": "兔叽の永会571.bds_py_26_light_thumb.png",
       "full": "兔叽の永会571.bds_py_26_light_thumb.png",
       "file_id": "bd8c6b82bc4bd38fd673c39c112d7260"
+    },
+    {
+      "name": "兔叽の永会571",
+      "file": "兔叽の永会571.bdi",
+      "thumb": "兔叽の永会571.bdi_py_26_light_thumb.png",
+      "full": "兔叽の永会571.bdi_py_26_light_thumb.png",
+      "file_id": "db7af8e04b0c97b910cd4b112a2caa39"
     }
   ]
 }
